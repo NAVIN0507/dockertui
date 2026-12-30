@@ -1,0 +1,10 @@
+services:
+  "app-21-v4-1779770650":
+    image: "app-21-image-v4-1779770650"
+    ports:
+      - "40775:3000/tcp"
+    environment:
+      - "PORT=3000"
+      - "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      - "NODE_VERSION=20.20.2"
+      - "YARN_VERSION=1.22.22"
