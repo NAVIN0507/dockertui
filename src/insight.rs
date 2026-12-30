@@ -9,7 +9,7 @@ use ratatui::{
 use std::{collections::BTreeMap, fs, io::Write};
 use tokio::process::Command;
 
-const HISTORY: &str = "docktui-history.log";
+const HISTORY: &str = "dockertui-history.log";
 
 // ---------- 1. Why is it broken? ----------
 pub async fn why(docker: &Docker, id: &str, logs: &str) -> Result<String, Error> {

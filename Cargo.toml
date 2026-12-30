@@ -1,10 +1,10 @@
 [package]
-name = "docktui"
-version = "0.1.2"
+name = "dockertui"
+version = "0.1.4"
 edition = "2024"
 description = "A terminal UI for Docker"
 license = "MIT"
-repository = "https://github.com/NAVIN0507/docktui"
+repository = "https://github.com/NAVIN0507/dockertui"
 readme = "README.md"
 
 [dependencies]

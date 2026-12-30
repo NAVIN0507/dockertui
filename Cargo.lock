@@ -410,8 +410,8 @@ dependencies = [
 ]
 
 [[package]]
-name = "docktui"
-version = "0.1.2"
+name = "dockertui"
+version = "0.1.4"
 dependencies = [
  "bollard",
  "chrono",

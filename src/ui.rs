@@ -37,7 +37,7 @@ pub fn draw(frame: &mut Frame, app: &App) {
 
     let running = app.panels[0].iter().filter(|c| c.color == GREEN).count();
     let top = Line::from(vec![
-        " 🐳 DockTUI ".fg(BG).bg(BLUE).bold(),
+        " 🐳 DockerTUI ".fg(BG).bg(BLUE).bold(),
         format!("  ● {running} running").fg(GREEN),
         format!("  ○ {} not running", app.panels[0].len() - running).fg(MUTED),
     ]);
