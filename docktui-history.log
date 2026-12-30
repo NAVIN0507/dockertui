@@ -1,6 +1,0 @@
-[30 Dec 17:20:38] gitea:
-    was Image: docker.gitea.com/gitea:1 | State: running | Ports: 2222->22 2222->22 3000->3000 3000->3000
-    now Image: docker.gitea.com/gitea:1 | State: restarting | Ports:
-[30 Dec 17:20:38] gitea:
-    was Image: docker.gitea.com/gitea:1 | State: restarting | Ports:
-    now Image: docker.gitea.com/gitea:1 | State: running | Ports: 2222->22 2222->22 3000->3000 3000->3000
